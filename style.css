@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Poppins:wght@400;600&display=swap');
+body { margin: 0; font-family: Arial, sans-serif; }
+header, footer { background: #1f3a93; color: white; padding: 15px; text-align: center; }
+nav a { color: white; margin: 0 10px; display: inline-block; }
+main { max-width: 900px; margin: auto; padding: 20px; }
+img { max-width: 100%; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 10px; text-align: left; }
+th { background: #dbe7ff; }
+.gallery { display: flex; flex-wrap: wrap; gap: 15px; }
+figure { flex: 1 1 200px; margin: 0; text-align: center; }
+form { max-width: 450px; }
+label { display: block; margin-top: 10px; }
+input, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+button { margin-top: 15px; padding: 10px 20px; background: #1f3a93; color: white; border: none; }
+figure img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+.gallery { display: flex; flex-wrap: wrap; gap: 15px; }
+figure { flex: 1 1 200px; margin: 0; text-align: center; }
+figure img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+figure img { transition: transform 0.3s; }
+figure img:hover { transform: scale(1.05); }
+.banner { display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 10px; }
+header { position: relative; }
+header img { position: absolute; top: 15px; right: 20px; width: 60px; }
+header { position: relative; }
+header img { position: absolute; top: 15px; right: 20px; width: 60px; height: 60px; object-fit: cover; border-radius: 50%; }
+/* Purple theme */
+body { background: #faf7ff; color: #2e2650; }
+header, footer { background: linear-gradient(135deg, #4b3b8f, #8e75c9); }
+header h2 { font-size: 2rem; margin-top: 5px; }
+
+nav a { text-decoration: none; padding: 8px 14px; border-radius: 20px; }
+nav a:hover { background: white; color: #4b3b8f; }
+
+h1 { text-align: center; color: #4b3b8f; }
+h2 { color: #6a55b0; }
+header h2 { color: white; }
+main img { border-radius: 16px; }
+
+figure { background: white; padding: 10px; border-radius: 16px; box-shadow: 0 4px 12px #d9cff2; }
+
+table { background: white; }
+th { background: #e6defa; }
+tr:hover { background: #f3efff; }
+
+form { margin: auto; background: white; padding: 25px; border-radius: 16px; box-shadow: 0 4px 12px #d9cff2; }
+input, textarea { border: 1px solid #b7a8e0; border-radius: 8px; }
+button { background: #4b3b8f; border-radius: 20px; cursor: pointer; }
+button:hover { background: #8e75c9; }
+/* Footer design */
+footer { background: #2e2650; border-top: 6px solid #c9b8f0; border-radius: 30px 30px 0 0; margin-top: 40px; padding: 25px 15px; }
+footer p { margin: 6px 0; }
+footer a { color: #c9b8f0; text-decoration: none; margin: 0 8px; }
+footer a:hover { color: white; text-decoration: underline; }
+/* Fonts */
+body { font-family: 'Poppins', Arial, sans-serif; line-height: 1.6; }
+h1, h2, h3 { font-family: 'Fredoka', Arial, sans-serif; }
+input, textarea, button { font-family: 'Poppins', Arial, sans-serif; }
+.center { text-align: center; }
+.cards { display: flex; flex-wrap: wrap; gap: 15px; }
+.cards div { flex: 1 1 200px; background: #efe9fd; padding: 15px; border-radius: 16px; text-align: center; }
+/* Header: logo and name on the left, pages on the right */
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 20px; text-align: left; }
+header img { position: static; width: 45px; height: 45px; }
+header h2 { margin: 0; font-size: 1.5rem; }
+header nav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; }
+header nav a { margin: 0; padding: 6px 10px; }
+
+/* Smaller footer */
+footer { margin-top: 20px; padding: 8px; border-top-width: 3px; border-radius: 15px 15px 0 0; font-size: 0.8rem; }
+footer h3 { margin: 0; font-size: 1rem; }
+footer p { margin: 2px 0; }
+
+/* Phones: menu goes under the name */
+@media (max-width: 600px) {
+  header nav { margin-left: 0; width: 100%; }
+  /* Button */
+.shop-btn { display: inline-block; background: #4b3b8f; color: white; padding: 12px 30px; border-radius: 30px; text-decoration: none; }
+.shop-btn:hover { background: #8e75c9; }
+
+/* Cards lift on hover */
+figure, .cards div { transition: transform 0.3s; }
+figure:hover, .cards div:hover { transform: translateY(-8px); }
+
+/* Welcome animation */
+@keyframes appear { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+main h1, .hero { animation: appear 1s; }
+.shop-btn { display: inline-block; background: #4b3b8f; color: white; padding: 12px 30px; border-radius: 30px; text-decoration: none; }
+.shop-btn:hover { background: #8e75c9; }
