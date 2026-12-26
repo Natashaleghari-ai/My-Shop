@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60">
+  <circle cx="30" cy="30" r="30" fill="#ffc93c"/>
+  <text x="30" y="38" font-family="Arial" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f3a93">MS</text>
+</svg>
